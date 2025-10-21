@@ -1,0 +1,5 @@
+{
+  "name": "Pathology CRM",
+  "description": "A mobile-friendly web app for managing doctor and patient data for a pathology blood collection center. Track visits, log tests, and export contact information for communication.",
+  "requestFramePermissions": []
+}
